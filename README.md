@@ -1,39 +1,19 @@
-# 👋 Hi — I'm Adrià Julián (AJulianSec)
+# 👋 Hi, I'm Adrià Julián (AJulianSec)
 
 **Student · ASIR (Systems Administration) | Cybersecurity & Networks Enthusiast**  
-Building a career at the intersection of networks, systems and security. I create labs, automate workflows with Python and build detection/playbooks for SIEMs. Open to internships and collaborative projects.
-
-[📄 Download CV](./assets/cv.pdf) · [🔗 LinkedIn](https://www.linkedin.com/in/your-linkedin) · [🌐 Portfolio](https://your-portfolio.example)
-
----
-
-## 🎯 Quick facts
-- Location: Molins de Rei (Barcelona), Spain  
-- Current: Studying **ASIR (Ciclo Superior)** with a profile in **Cybersecurity**  
-- Focus: Purple-Team (Red + Blue) — network security, SIEM, Linux, Windows, automation with Python
+Building a career at the intersection of networks, systems, and security. I create labs, automate workflows with Python, and build detection/playbooks for SIEMs.  
+Open to internships and collaborative projects.
 
 ---
 
-## 🛠️ Skills
-
-**Networks & Infra**
-- CCNA fundamentals, VLANs, routing (OSPF), NAT, ACLs, switching concepts  
-- DHCP, DNS, Samba, Active Directory basics
-
-**Security**
-- Firewall fundamentals (Palo Alto, Fortinet concepts), IDS/IPS (Suricata/Snort), hardening, incident response basics  
-- Pentesting basics: Nmap, Burp, Metasploit, OWASP top vulnerabilities
-
-**Dev / Automation**
-- Python (scripting for log parsing & automation), Bash, Git  
-- Docker, Virtualization (VirtualBox / KVM / Proxmox)
-
-**Data & Monitoring**
-- MySQL / MariaDB basics, SIEM: ELK / Wazuh (setup, basic detection rules), Splunk fundamentals
+## 🎯 Quick Facts
+- 🎓 Studying **ASIR (Ciclo Superior)** with a specialization in **Cybersecurity**  
+- 🧠 Focus: **Purple Team** (Red + Blue) — network security, SIEM, Linux, Windows, automation with Python  
+- 🌍 Based in Molins de Rei, Barcelona (Spain)
 
 ---
 
-## ✅ Certifications (completed)
+## 🏅 Certifications (Completed)
 - **Pearson IT Specialist — Device and Management**  
 - **Fortinet — Cybersecurity Associate**  
 - **Fortinet — Cybersecurity Fundamentals**  
@@ -41,68 +21,61 @@ Building a career at the intersection of networks, systems and security. I creat
 - **Microsoft Office Specialist: Excel Expert (2019)**  
 - **Microsoft Office Specialist: Access Expert (2019)**
 
-## 🚧 Certifications (in progress / planned)
-- **CCST (Cisco Certified Support Technician)** — Networking & Cybersecurity (in progress)  
-- **CCNA (Cisco Certified Network Associate)** — planned / in training  
-- **Oracle Database Associate** — planned  
-- **Palo Alto Cybersecurity Fundamentals** — planned  
-- **Python (professional learning path)** — planned
+---
 
-> _Tip: replace the “in progress” & “planned” items with completion dates or badges once you pass the exams._
+## 🚀 Featured Project
+
+<table>
+<tr>
+<td align="center" width="50%">
+<img src="https://raw.githubusercontent.com/AJulianSec/CyberShield-BlueTeam-Tool/main/assets/cybershield_encryptor.png" width="95%" alt="CyberShield Encryptor">
+</td>
+<td width="50%" valign="top">
+
+### 🛡️ CyberShield Encryptor — Blue Team Tool
+**Educational and ethical cybersecurity tool** for password strength evaluation, brute-force estimation, and text encryption/decryption (Caesar, XOR, AES).  
+
+**Key Features:**
+- Password complexity checker with real-time feedback  
+- Brute-force time estimator (PC / GPU / Cluster profiles)  
+- Multiple encryption algorithms: Caesar, XOR, AES-128/256  
+- Modern Python GUI built with **ttkbootstrap**
+
+<br>
+
+<a href="https://github.com/AJulianSec/CyberShield-BlueTeam-Tool" target="_blank">
+  <img src="https://img.shields.io/badge/View%20on%20GitHub-0078D4?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Link">
+</a>
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🔭 Projects & Labs (examples — link your repos)
+## 📊 GitHub Stats
 
-- **Lab: Red vs Blue** — Simulated attack & defense environment (Kali vs Windows/Ubuntu, detection with Wazuh/ELK).  
-  Repository: `github.com/AJulianSec/lab-red-vs-blue` *(placeholder — add link)*
-
-- **SIEM Demo** — ELK + Filebeat pipelines, detection rules and dashboards (use cases + Sigma rules).  
-  Repository: `github.com/AJulianSec/siem-demo` *(placeholder — add link)*
-
-- **Infrastructure Virtual** — Automated Ubuntu Server services: LDAP, MySQL, Nginx, OpenVPN (Ansible playbooks).  
-  Repository: `github.com/AJulianSec/infra-virtual` *(placeholder — add link)*
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AJulianSec&layout=compact&theme=tokyonight)  
+![Stats](https://github-readme-stats.vercel.app/api?username=AJulianSec&show_icons=true&count_private=true&theme=tokyonight)
 
 ---
 
-## 📊  Stats
+## 🧩 Badges & Tools
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AJulianSec&layout=compact&theme=dark)  
-![Stats](https://github-readme-stats.vercel.app/api?username=AJulianSec&show_icons=true&count_private=true&theme=dark)
-
----
-
-## 🏆 TryHackMe
-
-[![TryHackMe badge](./thm-badge.png)](https://tryhackme.com/p/AJulianSec)
-
----
-
-## 🔖 Badges (Certifications & Tools)
-
-![Pearson IT Specialist](https://img.shields.io/badge/Pearson-IT%20Specialist-blue?style=flat&logo=pearson)
-![Fortinet CA](https://img.shields.io/badge/Fortinet-Cybersec%20Associate-red?style=flat&logo=fortinet)
-![Microsoft Word](https://img.shields.io/badge/Microsoft-Word%20Expert-blue?style=flat&logo=microsoft-word)
-![Microsoft Excel](https://img.shields.io/badge/Microsoft-Excel%20Expert-green?style=flat&logo=microsoft-excel)
-![Oracle DB](https://img.shields.io/badge/Oracle-Database%20Associate-red?style=flat&logo=oracle)
-![Python](https://img.shields.io/badge/Python-Scripting%20(Learn)-blue?style=flat&logo=python)
-
----
-
-## 📚 Learning & Labs (what I'm studying now)
-- Preparing for **CCNA** (routing, switching, VLANs, subnetting) — hands-on in Packet Tracer & GNS3  
-- Building Purple-Team labs: Kali → Windows AD → Wazuh/ELK detections → automation with Python  
-- Learning Oracle SQL and expanding database hardening knowledge
-
----
-
-## 💼 What I'm looking for
-- Internships or junior roles in **Network Administration**, **SOC / Security Operations**, or **Junior Penetration Testing**.  
-- Collaborative open-source projects for SIEM rules, automation scripts, or vulnerable web apps for training.
+![Pearson IT Specialist](https://img.shields.io/badge/Pearson-IT%20Specialist-blue?style=flat-square&logo=pearson)
+![Fortinet Associate](https://img.shields.io/badge/Fortinet-Cybersecurity%20Associate-red?style=flat-square&logo=fortinet)
+![Microsoft Word](https://img.shields.io/badge/Microsoft-Word%20Expert-blue?style=flat-square&logo=microsoft-word)
+![Microsoft Excel](https://img.shields.io/badge/Microsoft-Excel%20Expert-green?style=flat-square&logo=microsoft-excel)
+![Python](https://img.shields.io/badge/Python-Scripting-blue?style=flat-square&logo=python)
+![Oracle](https://img.shields.io/badge/Oracle-Database-red?style=flat-square&logo=oracle)
 
 ---
 
 ## 📫 Contact
-- LinkedIn: https://www.linkedin.com/in/your-linkedin  
-- Portfolio: https://your-portfolio.example  
-- GitHub: https://github.com/AJulianSec
+
+- 💼 **LinkedIn:** [linkedin.com/in/adriajulian](https://www.linkedin.com/in/adriajulian/)  
+- 🌐 **Portfolio:** [adriajulian.com](http://adriajulian.com/)  
+- 🧑‍💻 **GitHub:** [github.com/AJulianSec](https://github.com/AJulianSec)
+
+
+
