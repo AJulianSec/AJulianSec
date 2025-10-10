@@ -49,9 +49,9 @@ Building a career at the intersection of networks, systems, and security. I crea
 
 ## 📫 Contact
 
-- LinkedIn: [https://www.linkedin.com/in/adriajulian/](https://www.linkedin.com/in/adriajulian/)  
-- Portfolio: [[http://adriajulian.com](http://adriajulian.com/)](https://www.adriajulian.com/)  
-- GitHub: [https://github.com/AJulianSec](https://github.com/AJulianSec)
+💼 **LinkedIn:** [linkedin.com/in/adriajulian](https://www.linkedin.com/in/adriajulian/)  
+🌐 **Portfolio:** [adriajulian.com](https://www.adriajulian.com/)  
+🐙 **GitHub:** [github.com/AJulianSec](https://github.com/AJulianSec)
 
 
 
