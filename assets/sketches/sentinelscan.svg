@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="anim is-armed is-live anim--ss" viewBox="0 0 320 200" width="640" height="400" role="img" aria-labelledby="anim-ss-t"><title id="anim-ss-t">Animation: port scan of an authorised lab</title><style>.anim { display: block; width: 100%; height: 100%; }
+.anim text { font-family: ui-monospace, 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace; }
+.anim__box { fill: #171B21; stroke: #5E6A79; stroke-width: 1; }
+.anim__box--sm { stroke: #36404C; }
+.anim__panel { fill: #171B21; stroke: #36404C; stroke-width: 1; }
+.anim__term { fill: #090B0E; stroke: #36404C; stroke-width: 1; }
+.anim__link, .anim__wire path { fill: none; stroke: #36404C; stroke-width: 1.25; }
+.anim__host { fill: #8A94A1; }
+.anim__name { font-size: 10px; font-weight: 700; fill: #E8EBEF; text-anchor: middle; }
+.anim__label { font-size: 9.5px; fill: #8A94A1; text-anchor: middle; letter-spacing: 0.04em; }
+.anim__caption { font-size: 9.5px; fill: #A9B1BC; text-anchor: middle; }
+.anim__cmd { font-size: 9px; fill: #A9B1BC; }
+.anim__prompt { fill: #5BD68A; }
+.anim__path { fill: #4CC9F0; }
+.anim__chip rect { fill: #171B21; stroke: #5E6A79; stroke-width: 1; }
+.anim__chip text { font-size: 9.5px; fill: #A9B1BC; text-anchor: middle; }
+.nodo__packet { fill: #5BD68A; opacity: 0; }
+.anim__chip--c4 rect { stroke: #5BD68A; }
+.anim__chip--c4 text { fill: #5BD68A; }
+.cs__plain { fill: #8A94A1; opacity: 0.55; }
+.cs__cipher { font-size: 8.5px; fill: #5BD68A; }
+.cs__in { fill: #8A94A1; opacity: 0; }
+.cs__out { fill: #5BD68A; opacity: 0; }
+.cs__shackle { fill: none; stroke: #5E6A79; stroke-width: 3; stroke-linecap: round; }
+.cs__body { stroke: #5BD68A; }
+.cs__hole { fill: #5BD68A; }
+.cs__hole-s { stroke: #5BD68A; stroke-width: 2; stroke-linecap: round; }
+.ss__cell rect { fill: #171B21; stroke: #36404C; stroke-width: 1; }
+.ss__cell--open rect { stroke: #5BD68A; fill: #10261A; }
+.ss__port { font-size: 11px; font-weight: 700; fill: #E8EBEF; }
+.ss__svc { font-size: 8.5px; fill: #8A94A1; text-anchor: end; }
+.ss__status { font-size: 8.5px; fill: #8A94A1; }
+.ss__status--open { fill: #5BD68A; }
+.ss__state text { font-size: 9px; fill: #A9B1BC; }
+.ss__state--run circle { fill: #F2B33D; }
+.ss__state--done circle { fill: #5BD68A; }
+.ss__state--run { opacity: 0; }
+.ss__ok { fill: #5BD68A; }
+.ss__report { text-anchor: start; }
+.ss__scope { text-anchor: end; fill: #8A94A1; }
+.sl__led { fill: #5BD68A; }
+.sl__svc { font-size: 9.5px; font-weight: 700; fill: #E8EBEF; }
+.sl__port { font-size: 8px; fill: #8A94A1; }
+.sl__out { font-size: 9px; fill: #5BD68A; }
+@media (prefers-reduced-motion: no-preference) {
+.anim.is-armed * { animation-play-state: paused; }
+.anim.is-armed.is-live * { animation-play-state: running; }
+.anim.is-armed .nodo__packet { animation: nodo-packet 9s linear infinite both; }
+.anim.is-armed .anim__chip--c1 rect { animation: chip-hit 9s infinite both; }
+.anim.is-armed .anim__chip--c2 rect { animation: chip-hit 9s 0.7s infinite both; }
+.anim.is-armed .anim__chip--c3 rect { animation: chip-hit 9s 1.4s infinite both; }
+.anim.is-armed .anim__chip--c4 rect { animation: nodo-valid 9s infinite both; }
+.anim.is-armed .anim__chip--c4 text { animation: nodo-valid-text 9s infinite both; }
+.anim.is-armed .nodo__b { animation: nodo-build 9s infinite both; }
+.anim.is-armed .nodo__b1 { animation-delay: 2.4s; }
+.anim.is-armed .nodo__b2 { animation-delay: 2.9s; }
+.anim.is-armed .nodo__b3 { animation-delay: 3.4s; }
+.anim.is-armed .nodo__b4 { animation-delay: 3.9s; }
+.anim.is-armed .nodo__stats { animation: nodo-valid-text 9s infinite both; }
+.anim.is-armed .cs__shackle { animation: cs-shackle 7s infinite both; }
+.anim.is-armed .cs__in { animation: cs-in 7s infinite both; }
+.anim.is-armed .cs__in--1 { animation-delay: 0.35s; }
+.anim.is-armed .cs__in--2 { animation-delay: 0.7s; }
+.anim.is-armed .cs__out { animation: cs-out 7s infinite both; }
+.anim.is-armed .cs__out--0 { animation-delay: 1.5s; }
+.anim.is-armed .cs__out--1 { animation-delay: 1.85s; }
+.anim.is-armed .cs__out--2 { animation-delay: 2.2s; }
+.anim.is-armed .cs__cipher { animation: line-in 7s infinite both; }
+.anim.is-armed .cs__cipher--0 { animation-delay: 1.7s; }
+.anim.is-armed .cs__cipher--1 { animation-delay: 2s; }
+.anim.is-armed .cs__cipher--2 { animation-delay: 2.3s; }
+.anim.is-armed .cs__cipher--3 { animation-delay: 2.6s; }
+.anim.is-armed .cs__cipher--4 { animation-delay: 2.9s; }
+.anim.is-armed .ss__cell rect { animation: ss-probe 8s infinite both; }
+.anim.is-armed .ss__cell--open rect { animation-name: ss-probe-open; }
+.anim.is-armed .ss__cell--open .ss__status { animation: ss-open-text 8s infinite both; }
+.anim.is-armed .ss__d1 rect, .anim.is-armed .ss__d1 .ss__status { animation-delay: 0.35s; }
+.anim.is-armed .ss__d2 rect { animation-delay: 0.7s; }
+.anim.is-armed .ss__d3 rect { animation-delay: 1.05s; }
+.anim.is-armed .ss__d4 rect { animation-delay: 1.4s; }
+.anim.is-armed .ss__d5 rect, .anim.is-armed .ss__d5 .ss__status { animation-delay: 1.75s; }
+.anim.is-armed .ss__d6 rect { animation-delay: 2.1s; }
+.anim.is-armed .ss__d7 rect { animation-delay: 2.45s; }
+.anim.is-armed .ss__d8 rect, .anim.is-armed .ss__d8 .ss__status { animation-delay: 2.8s; }
+.anim.is-armed .ss__d9 rect { animation-delay: 3.15s; }
+.anim.is-armed .ss__d10 rect { animation-delay: 3.5s; }
+.anim.is-armed .ss__d11 rect { animation-delay: 3.85s; }
+.anim.is-armed .ss__state--run { animation: ss-run 8s infinite both; }
+.anim.is-armed .ss__state--done, .anim.is-armed .ss__report { animation: ss-done 8s infinite both; }
+.anim.is-armed .sl__led { animation: sl-led 1.8s ease-in-out infinite both; }
+.anim.is-armed .sl__led--1 { animation-delay: 0.6s; }
+.anim.is-armed .sl__led--2 { animation-delay: 1.2s; }
+.anim.is-armed .sl__line { animation: sl-line 9s infinite both; }
+.anim.is-armed .sl__line--1 { animation-delay: 0.6s; }
+.anim.is-armed .sl__line--2 { animation-delay: 1.6s; }
+.anim.is-armed .sl__line--3 { animation-delay: 2.2s; }
+.anim.is-armed .sl__line--4 { animation-delay: 3.2s; }
+.anim.is-armed .sl__line--5 { animation-delay: 3.8s; }
+}
+@keyframes nodo-packet {
+0% { opacity: 1; transform: translateX(0); }
+24% { opacity: 1; transform: translateX(296px); }
+26%, 100% { opacity: 0; transform: translateX(296px); }
+}
+@keyframes chip-hit { 0%, 2% { stroke: #5E6A79; } 5% { stroke: #5BD68A; } 14%, 100% { stroke: #5E6A79; } }
+@keyframes nodo-valid { 0%, 56% { stroke: #5E6A79; } 58%, 92% { stroke: #5BD68A; } 95%, 100% { stroke: #5E6A79; } }
+@keyframes nodo-valid-text { 0%, 56% { opacity: 0.35; } 58%, 92% { opacity: 1; } 95%, 100% { opacity: 0.35; } }
+@keyframes nodo-build { 0% { opacity: 0; } 6%, 80% { opacity: 1; } 86%, 100% { opacity: 0; } }
+@keyframes cs-shackle { 0%, 16% { transform: translateY(-6px); } 22%, 86% { transform: translateY(0); } 94%, 100% { transform: translateY(-6px); } }
+@keyframes cs-in { 0% { opacity: 0; transform: translateX(0); } 3% { opacity: 1; } 14% { opacity: 1; transform: translateX(30px); } 16%, 100% { opacity: 0; transform: translateX(30px); } }
+@keyframes cs-out { 0% { opacity: 0; transform: translateX(0); } 3% { opacity: 1; } 14% { opacity: 1; transform: translateX(34px); } 16%, 100% { opacity: 0; transform: translateX(34px); } }
+@keyframes line-in { 0% { opacity: 0; } 4%, 62% { opacity: 1; } 70%, 100% { opacity: 0; } }
+@keyframes ss-probe { 0% { stroke: #36404C; } 2% { stroke: #F2B33D; } 6%, 100% { stroke: #36404C; } }
+@keyframes ss-probe-open {
+0% { stroke: #36404C; fill: #171B21; } 2% { stroke: #F2B33D; fill: #171B21; }
+5%, 70% { stroke: #5BD68A; fill: #10261A; } 76%, 100% { stroke: #36404C; fill: #171B21; }
+}
+@keyframes ss-open-text { 0%, 4% { opacity: 0; } 6%, 70% { opacity: 1; } 76%, 100% { opacity: 0; } }
+@keyframes ss-run { 0%, 56% { opacity: 1; } 58%, 100% { opacity: 0; } }
+@keyframes ss-done { 0%, 58% { opacity: 0; } 60%, 92% { opacity: 1; } 96%, 100% { opacity: 0; } }
+@keyframes sl-led { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+@keyframes sl-line { 0% { opacity: 0; } 3%, 58% { opacity: 1; } 64%, 100% { opacity: 0; } }</style><defs><pattern id="g" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.5" fill="rgba(255,255,255,0.07)"/></pattern></defs><rect width="320" height="200" rx="4" fill="#111419"/><rect width="320" height="200" rx="4" fill="url(#g)"/><rect x="0.5" y="0.5" width="319" height="199" rx="4" fill="none" stroke="#262C35"/><text class="anim__cmd" x="14" y="24"><tspan class="anim__prompt">$</tspan> sentinelscan --quick</text><g class="ss__state ss__state--run"><circle cx="232" cy="20" r="3.5" /><text x="242" y="24">scanning…</text></g><g class="ss__state ss__state--done"><circle cx="232" cy="20" r="3.5" /><text x="242" y="24">report ready</text></g><g class="ss__cell ss__d0"><rect x="14" y="38" width="66" height="34" rx="3" /><text class="ss__port" x="22" y="53">21</text><text class="ss__status" x="22" y="66">closed</text></g><g class="ss__cell ss__cell--open ss__open--ssh ss__d1"><rect x="90" y="38" width="66" height="34" rx="3" /><text class="ss__port" x="98" y="53">22</text><text class="ss__svc" x="148" y="53">ssh</text><text class="ss__status ss__status--open" x="98" y="66">open</text></g><g class="ss__cell ss__d2"><rect x="166" y="38" width="66" height="34" rx="3" /><text class="ss__port" x="174" y="53">23</text><text class="ss__status" x="174" y="66">closed</text></g><g class="ss__cell ss__d3"><rect x="242" y="38" width="66" height="34" rx="3" /><text class="ss__port" x="250" y="53">25</text><text class="ss__status" x="250" y="66">closed</text></g><g class="ss__cell ss__d4"><rect x="14" y="82" width="66" height="34" rx="3" /><text class="ss__port" x="22" y="97">53</text><text class="ss__status" x="22" y="110">closed</text></g><g class="ss__cell ss__cell--open ss__open--http ss__d5"><rect x="90" y="82" width="66" height="34" rx="3" /><text class="ss__port" x="98" y="97">80</text><text class="ss__svc" x="148" y="97">http</text><text class="ss__status ss__status--open" x="98" y="110">open</text></g><g class="ss__cell ss__d6"><rect x="166" y="82" width="66" height="34" rx="3" /><text class="ss__port" x="174" y="97">110</text><text class="ss__status" x="174" y="110">closed</text></g><g class="ss__cell ss__d7"><rect x="242" y="82" width="66" height="34" rx="3" /><text class="ss__port" x="250" y="97">143</text><text class="ss__status" x="250" y="110">closed</text></g><g class="ss__cell ss__cell--open ss__open--https ss__d8"><rect x="14" y="126" width="66" height="34" rx="3" /><text class="ss__port" x="22" y="141">443</text><text class="ss__svc" x="72" y="141">https</text><text class="ss__status ss__status--open" x="22" y="154">open</text></g><g class="ss__cell ss__d9"><rect x="90" y="126" width="66" height="34" rx="3" /><text class="ss__port" x="98" y="141">445</text><text class="ss__status" x="98" y="154">closed</text></g><g class="ss__cell ss__d10"><rect x="166" y="126" width="66" height="34" rx="3" /><text class="ss__port" x="174" y="141">3306</text><text class="ss__status" x="174" y="154">closed</text></g><g class="ss__cell ss__d11"><rect x="242" y="126" width="66" height="34" rx="3" /><text class="ss__port" x="250" y="141">3389</text><text class="ss__status" x="250" y="154">closed</text></g><text class="anim__caption ss__report" x="14" y="186"><tspan class="ss__ok">3 open</tspan> · <tspan class="anim__path">reports/report.html</tspan></text><text class="anim__caption ss__scope" x="306" y="186">authorised lab</text></svg>

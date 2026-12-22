@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="anim is-armed is-live anim--cs" viewBox="0 0 320 200" width="640" height="400" role="img" aria-labelledby="anim-cs-t"><title id="anim-cs-t">Animation: encrypting text with AES-256-GCM</title><style>.anim { display: block; width: 100%; height: 100%; }
+.anim text { font-family: ui-monospace, 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace; }
+.anim__box { fill: #171B21; stroke: #5E6A79; stroke-width: 1; }
+.anim__box--sm { stroke: #36404C; }
+.anim__panel { fill: #171B21; stroke: #36404C; stroke-width: 1; }
+.anim__term { fill: #090B0E; stroke: #36404C; stroke-width: 1; }
+.anim__link, .anim__wire path { fill: none; stroke: #36404C; stroke-width: 1.25; }
+.anim__host { fill: #8A94A1; }
+.anim__name { font-size: 10px; font-weight: 700; fill: #E8EBEF; text-anchor: middle; }
+.anim__label { font-size: 9.5px; fill: #8A94A1; text-anchor: middle; letter-spacing: 0.04em; }
+.anim__caption { font-size: 9.5px; fill: #A9B1BC; text-anchor: middle; }
+.anim__cmd { font-size: 9px; fill: #A9B1BC; }
+.anim__prompt { fill: #5BD68A; }
+.anim__path { fill: #4CC9F0; }
+.anim__chip rect { fill: #171B21; stroke: #5E6A79; stroke-width: 1; }
+.anim__chip text { font-size: 9.5px; fill: #A9B1BC; text-anchor: middle; }
+.nodo__packet { fill: #5BD68A; opacity: 0; }
+.anim__chip--c4 rect { stroke: #5BD68A; }
+.anim__chip--c4 text { fill: #5BD68A; }
+.cs__plain { fill: #8A94A1; opacity: 0.55; }
+.cs__cipher { font-size: 8.5px; fill: #5BD68A; }
+.cs__in { fill: #8A94A1; opacity: 0; }
+.cs__out { fill: #5BD68A; opacity: 0; }
+.cs__shackle { fill: none; stroke: #5E6A79; stroke-width: 3; stroke-linecap: round; }
+.cs__body { stroke: #5BD68A; }
+.cs__hole { fill: #5BD68A; }
+.cs__hole-s { stroke: #5BD68A; stroke-width: 2; stroke-linecap: round; }
+.ss__cell rect { fill: #171B21; stroke: #36404C; stroke-width: 1; }
+.ss__cell--open rect { stroke: #5BD68A; fill: #10261A; }
+.ss__port { font-size: 11px; font-weight: 700; fill: #E8EBEF; }
+.ss__svc { font-size: 8.5px; fill: #8A94A1; text-anchor: end; }
+.ss__status { font-size: 8.5px; fill: #8A94A1; }
+.ss__status--open { fill: #5BD68A; }
+.ss__state text { font-size: 9px; fill: #A9B1BC; }
+.ss__state--run circle { fill: #F2B33D; }
+.ss__state--done circle { fill: #5BD68A; }
+.ss__state--run { opacity: 0; }
+.ss__ok { fill: #5BD68A; }
+.ss__report { text-anchor: start; }
+.ss__scope { text-anchor: end; fill: #8A94A1; }
+.sl__led { fill: #5BD68A; }
+.sl__svc { font-size: 9.5px; font-weight: 700; fill: #E8EBEF; }
+.sl__port { font-size: 8px; fill: #8A94A1; }
+.sl__out { font-size: 9px; fill: #5BD68A; }
+@media (prefers-reduced-motion: no-preference) {
+.anim.is-armed * { animation-play-state: paused; }
+.anim.is-armed.is-live * { animation-play-state: running; }
+.anim.is-armed .nodo__packet { animation: nodo-packet 9s linear infinite both; }
+.anim.is-armed .anim__chip--c1 rect { animation: chip-hit 9s infinite both; }
+.anim.is-armed .anim__chip--c2 rect { animation: chip-hit 9s 0.7s infinite both; }
+.anim.is-armed .anim__chip--c3 rect { animation: chip-hit 9s 1.4s infinite both; }
+.anim.is-armed .anim__chip--c4 rect { animation: nodo-valid 9s infinite both; }
+.anim.is-armed .anim__chip--c4 text { animation: nodo-valid-text 9s infinite both; }
+.anim.is-armed .nodo__b { animation: nodo-build 9s infinite both; }
+.anim.is-armed .nodo__b1 { animation-delay: 2.4s; }
+.anim.is-armed .nodo__b2 { animation-delay: 2.9s; }
+.anim.is-armed .nodo__b3 { animation-delay: 3.4s; }
+.anim.is-armed .nodo__b4 { animation-delay: 3.9s; }
+.anim.is-armed .nodo__stats { animation: nodo-valid-text 9s infinite both; }
+.anim.is-armed .cs__shackle { animation: cs-shackle 7s infinite both; }
+.anim.is-armed .cs__in { animation: cs-in 7s infinite both; }
+.anim.is-armed .cs__in--1 { animation-delay: 0.35s; }
+.anim.is-armed .cs__in--2 { animation-delay: 0.7s; }
+.anim.is-armed .cs__out { animation: cs-out 7s infinite both; }
+.anim.is-armed .cs__out--0 { animation-delay: 1.5s; }
+.anim.is-armed .cs__out--1 { animation-delay: 1.85s; }
+.anim.is-armed .cs__out--2 { animation-delay: 2.2s; }
+.anim.is-armed .cs__cipher { animation: line-in 7s infinite both; }
+.anim.is-armed .cs__cipher--0 { animation-delay: 1.7s; }
+.anim.is-armed .cs__cipher--1 { animation-delay: 2s; }
+.anim.is-armed .cs__cipher--2 { animation-delay: 2.3s; }
+.anim.is-armed .cs__cipher--3 { animation-delay: 2.6s; }
+.anim.is-armed .cs__cipher--4 { animation-delay: 2.9s; }
+.anim.is-armed .ss__cell rect { animation: ss-probe 8s infinite both; }
+.anim.is-armed .ss__cell--open rect { animation-name: ss-probe-open; }
+.anim.is-armed .ss__cell--open .ss__status { animation: ss-open-text 8s infinite both; }
+.anim.is-armed .ss__d1 rect, .anim.is-armed .ss__d1 .ss__status { animation-delay: 0.35s; }
+.anim.is-armed .ss__d2 rect { animation-delay: 0.7s; }
+.anim.is-armed .ss__d3 rect { animation-delay: 1.05s; }
+.anim.is-armed .ss__d4 rect { animation-delay: 1.4s; }
+.anim.is-armed .ss__d5 rect, .anim.is-armed .ss__d5 .ss__status { animation-delay: 1.75s; }
+.anim.is-armed .ss__d6 rect { animation-delay: 2.1s; }
+.anim.is-armed .ss__d7 rect { animation-delay: 2.45s; }
+.anim.is-armed .ss__d8 rect, .anim.is-armed .ss__d8 .ss__status { animation-delay: 2.8s; }
+.anim.is-armed .ss__d9 rect { animation-delay: 3.15s; }
+.anim.is-armed .ss__d10 rect { animation-delay: 3.5s; }
+.anim.is-armed .ss__d11 rect { animation-delay: 3.85s; }
+.anim.is-armed .ss__state--run { animation: ss-run 8s infinite both; }
+.anim.is-armed .ss__state--done, .anim.is-armed .ss__report { animation: ss-done 8s infinite both; }
+.anim.is-armed .sl__led { animation: sl-led 1.8s ease-in-out infinite both; }
+.anim.is-armed .sl__led--1 { animation-delay: 0.6s; }
+.anim.is-armed .sl__led--2 { animation-delay: 1.2s; }
+.anim.is-armed .sl__line { animation: sl-line 9s infinite both; }
+.anim.is-armed .sl__line--1 { animation-delay: 0.6s; }
+.anim.is-armed .sl__line--2 { animation-delay: 1.6s; }
+.anim.is-armed .sl__line--3 { animation-delay: 2.2s; }
+.anim.is-armed .sl__line--4 { animation-delay: 3.2s; }
+.anim.is-armed .sl__line--5 { animation-delay: 3.8s; }
+}
+@keyframes nodo-packet {
+0% { opacity: 1; transform: translateX(0); }
+24% { opacity: 1; transform: translateX(296px); }
+26%, 100% { opacity: 0; transform: translateX(296px); }
+}
+@keyframes chip-hit { 0%, 2% { stroke: #5E6A79; } 5% { stroke: #5BD68A; } 14%, 100% { stroke: #5E6A79; } }
+@keyframes nodo-valid { 0%, 56% { stroke: #5E6A79; } 58%, 92% { stroke: #5BD68A; } 95%, 100% { stroke: #5E6A79; } }
+@keyframes nodo-valid-text { 0%, 56% { opacity: 0.35; } 58%, 92% { opacity: 1; } 95%, 100% { opacity: 0.35; } }
+@keyframes nodo-build { 0% { opacity: 0; } 6%, 80% { opacity: 1; } 86%, 100% { opacity: 0; } }
+@keyframes cs-shackle { 0%, 16% { transform: translateY(-6px); } 22%, 86% { transform: translateY(0); } 94%, 100% { transform: translateY(-6px); } }
+@keyframes cs-in { 0% { opacity: 0; transform: translateX(0); } 3% { opacity: 1; } 14% { opacity: 1; transform: translateX(30px); } 16%, 100% { opacity: 0; transform: translateX(30px); } }
+@keyframes cs-out { 0% { opacity: 0; transform: translateX(0); } 3% { opacity: 1; } 14% { opacity: 1; transform: translateX(34px); } 16%, 100% { opacity: 0; transform: translateX(34px); } }
+@keyframes line-in { 0% { opacity: 0; } 4%, 62% { opacity: 1; } 70%, 100% { opacity: 0; } }
+@keyframes ss-probe { 0% { stroke: #36404C; } 2% { stroke: #F2B33D; } 6%, 100% { stroke: #36404C; } }
+@keyframes ss-probe-open {
+0% { stroke: #36404C; fill: #171B21; } 2% { stroke: #F2B33D; fill: #171B21; }
+5%, 70% { stroke: #5BD68A; fill: #10261A; } 76%, 100% { stroke: #36404C; fill: #171B21; }
+}
+@keyframes ss-open-text { 0%, 4% { opacity: 0; } 6%, 70% { opacity: 1; } 76%, 100% { opacity: 0; } }
+@keyframes ss-run { 0%, 56% { opacity: 1; } 58%, 100% { opacity: 0; } }
+@keyframes ss-done { 0%, 58% { opacity: 0; } 60%, 92% { opacity: 1; } 96%, 100% { opacity: 0; } }
+@keyframes sl-led { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+@keyframes sl-line { 0% { opacity: 0; } 3%, 58% { opacity: 1; } 64%, 100% { opacity: 0; } }</style><defs><pattern id="g" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.5" fill="rgba(255,255,255,0.07)"/></pattern></defs><rect width="320" height="200" rx="4" fill="#111419"/><rect width="320" height="200" rx="4" fill="url(#g)"/><rect x="0.5" y="0.5" width="319" height="199" rx="4" fill="none" stroke="#262C35"/><text class="anim__label" x="58" y="34">plaintext</text><text class="anim__label" x="262" y="34">ciphertext</text><rect class="anim__panel" x="10" y="42" width="96" height="112" rx="4" /><rect class="anim__panel" x="214" y="42" width="96" height="112" rx="4" /><rect class="cs__plain" x="20" y="58" width="70" height="6" rx="3" /><rect class="cs__plain" x="20" y="76" width="52" height="6" rx="3" /><rect class="cs__plain" x="20" y="94" width="76" height="6" rx="3" /><rect class="cs__plain" x="20" y="112" width="40" height="6" rx="3" /><rect class="cs__plain" x="20" y="130" width="62" height="6" rx="3" /><text class="cs__cipher cs__cipher--0" x="222" y="64">Q1MxAQAfvz0k</text><text class="cs__cipher cs__cipher--1" x="222" y="82">oadw6hXguFBc</text><text class="cs__cipher cs__cipher--2" x="222" y="100">yoHxDGz0Nln5</text><text class="cs__cipher cs__cipher--3" x="222" y="118">xlaUGWasM6Oj</text><text class="cs__cipher cs__cipher--4" x="222" y="136">GoSFTmBVYK2a</text><g class="anim__wire"><path d="M106 110 H138 M182 110 H214" /></g><rect class="cs__in cs__in--0" x="106" y="107" width="8" height="6" rx="1" /><rect class="cs__out cs__out--0" x="174" y="107" width="8" height="6" rx="1" /><rect class="cs__in cs__in--1" x="106" y="107" width="8" height="6" rx="1" /><rect class="cs__out cs__out--1" x="174" y="107" width="8" height="6" rx="1" /><rect class="cs__in cs__in--2" x="106" y="107" width="8" height="6" rx="1" /><rect class="cs__out cs__out--2" x="174" y="107" width="8" height="6" rx="1" /><path class="cs__shackle" d="M148 92 V82 a12 12 0 0 1 24 0 V92" /><rect class="anim__box cs__body" x="138" y="92" width="44" height="36" rx="4" /><circle class="cs__hole" cx="160" cy="107" r="3" /><path class="cs__hole-s" d="M160 109 V116" /><text class="anim__name" x="160" y="146">AES-256-GCM</text><text class="anim__caption" x="160" y="186">PBKDF2 key · random salt and nonce</text></svg>

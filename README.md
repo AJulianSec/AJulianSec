@@ -11,17 +11,25 @@ IT support and networking technician in training (CFGS ASIR, cybersecurity profi
 **[Nodo](https://github.com/AJulianSec/nodo-assistant)**: Python, FastAPI, Next.js, RAG
 A local AI assistant for networking and security, built on an open model (Qwen3.5 9B in LM Studio); I did not train the model, I built the system around it. From one sentence it designs a CCNA lab for Packet Tracer: the model fills in a short intent and deterministic code builds and validates the network (one real example: 51 devices, 71 links, 2,039 IOS lines, no errors). Hybrid search (BM25 + embeddings) over my own notes, subnet tools, defences against prompt injection, DNS rebinding and CSRF. 140 tests, CodeQL and a step-by-step guide in Spanish and English.
 
+<img src="assets/sketches/nodo.svg" alt="Nodo: from one sentence to a validated network" width="420">
+
 **[Enterprise Network Lab](https://github.com/AJulianSec/enterprise-network-lab-cisco)**: Cisco IOS, Packet Tracer
 A school network with dual ISPs, two edge routers running HSRP, three layer-3 core switches running OSPF and LACP EtherChannel, and 11 access switches across 17 VLANs. Management goes through SSH v2 and RADIUS; access ports use DHCP snooping and port-security. The repo has the configs for all 16 devices, a hardening review and a CI check that blocks unredacted passwords.
 
 **[SentinelScan](https://github.com/AJulianSec/SentinelScan)**: Python, asyncio
-A TCP/UDP port scanner for authorized environments. It grabs service banners (decoding binary ones such as the MySQL handshake), matches them against a local vulnerability database and writes TXT, JSON, CSV and HTML reports. The README also covers how defenders detect a scan. Tests run in GitHub Actions.
+A TCP/UDP port scanner for authorized environments. It grabs service banners (decoding binary ones such as the MySQL handshake), matches them against a local vulnerability database and writes TXT, JSON, CSV and HTML reports. It finds the same open ports as Nmap in a side-by-side test, writes one-event-per-line output for Wazuh or Elastic, and the README covers how defenders detect a scan. Tests run in GitHub Actions.
+
+<img src="assets/sketches/sentinelscan.svg" alt="SentinelScan: port scan of an authorised lab" width="420">
 
 **[CyberShield Encryptor](https://github.com/AJulianSec/CyberShield-BlueTeam-Tool)**: Python, cryptography
-A password analyser that rates passwords the way attackers crack them (zxcvbn plus Spanish wordlists, realistic attack vs. pure brute force), and AES-GCM text and file encryption (PBKDF2, 600,000 iterations). GUI and CLI in English and Spanish, with tests in GitHub Actions.
+A password analyser that rates passwords the way attackers crack them (zxcvbn plus Spanish wordlists, realistic attack vs. pure brute force), and AES-GCM text and file encryption (PBKDF2, 600,000 iterations). It also checks Have I Been Pwned without sending the password (k-anonymity). GUI and CLI in English and Spanish, with tests and Windows builds with SHA-256 checksums from GitHub Actions.
+
+<img src="assets/sketches/cybershield.svg" alt="CyberShield: encrypting text with AES-256-GCM" width="420">
 
 **[SysLab](https://syslab.adriajulian.com/)**: Linux, Bash
 A learning lab for Linux administration, networking, services, permissions and logs.
+
+<img src="assets/sketches/syslab.svg" alt="SysLab: a Linux server and the checks from a guide" width="420">
 
 > **In progress:** an academic infrastructure project covering networking, identity, web, database and security services. It will be published when it is finished.
 
