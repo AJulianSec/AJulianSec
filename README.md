@@ -38,10 +38,10 @@ A learning lab for Linux administration, networking, services, permissions and l
 **Network technician (internship)**, IT services company, Nov 2025 to Jun 2026
 
 - Diagnosed and followed up user, connectivity and network incidents for several clients.
-- Helped review and configure security policies on Fortinet FortiGate.
+- Configured and managed security policies on Fortinet FortiGate firewalls.
 - Set up UniFi and Fortinet access points and helped with Wi-Fi segmentation.
 - Supported IPsec/SSL VPN configuration and remote-access checks.
-- Configured switches and reviewed basic routing.
+- Configured and troubleshot Cisco switches, VLANs and basic routing.
 
 ## Tools I have used
 
