@@ -1,5 +1,7 @@
 # Adrià Julián
 
+🌐 **English** · [Español](README.es.md)
+
 IT support and networking technician in training (CFGS ASIR, cybersecurity profile), based in Barcelona. I did an eight-month internship at an IT services company working with Fortinet, UniFi, VPN and Wi-Fi. Outside of it I build network and security labs and write small Python tools.
 
 **Looking for a part-time job** in IT support, networking or cybersecurity, in Barcelona or remote.
@@ -14,7 +16,7 @@ A local AI assistant for networking and security, built on an open model (Qwen3.
 <img src="assets/sketches/nodo.svg" alt="Nodo: from one sentence to a validated network" width="420">
 
 **[Enterprise Network Lab](https://github.com/AJulianSec/enterprise-network-lab-cisco)**: Cisco IOS, Packet Tracer
-A school network with dual ISPs, two edge routers running HSRP, three layer-3 core switches running OSPF and LACP EtherChannel, and 11 access switches across 17 VLANs. Management goes through SSH v2 and RADIUS; access ports use DHCP snooping and port-security. The repo has the configs for all 16 devices, a hardening review and a CI check that blocks unredacted passwords.
+A school network with dual ISPs, two edge routers, three layer-3 core switches running OSPF and LACP EtherChannel, and 11 access switches across 18 VLANs. Management goes through SSH v2, with RADIUS login on the access switches; access ports use DHCP snooping and port-security. The repo has the configs for all 16 devices, a hardening review that lists what is still missing (such as working HSRP redundancy) and a CI check that blocks unredacted passwords.
 
 **[SentinelScan](https://github.com/AJulianSec/SentinelScan)**: Python, asyncio
 A TCP/UDP port scanner for authorized environments. It grabs service banners (decoding binary ones such as the MySQL handshake), can actively probe HTTP, TLS, RDP and SMB to identify silent services, matches them against a local vulnerability database and writes TXT, JSON, CSV and HTML reports. It finds the same open ports as Nmap in a side-by-side test, writes one-event-per-line output for Wazuh or Elastic, and the README covers how defenders detect a scan. Tests run in GitHub Actions.
