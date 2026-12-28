@@ -13,25 +13,29 @@ Técnico de soporte IT y redes en formación (CFGS ASIR, perfil de cibersegurida
 **[Nodo](https://github.com/AJulianSec/nodo-assistant)**: Python, FastAPI, Next.js, RAG
 Asistente de IA local para redes y seguridad, construido sobre un modelo abierto (Qwen3.5 9B en LM Studio); el modelo no lo he entrenado yo, he construido el sistema que lo rodea. A partir de una frase diseña un laboratorio CCNA para Packet Tracer: el modelo rellena una intención breve y código determinista construye y valida la red (un ejemplo real: 51 equipos, 71 enlaces, 2039 líneas IOS, sin errores). Búsqueda híbrida (BM25 + embeddings) en mis apuntes, herramientas de subredes y defensas contra prompt injection, DNS rebinding y CSRF. 151 tests, CodeQL y una guía paso a paso en español e inglés.
 
-<img src="assets/sketches/nodo.svg" alt="Nodo: de una frase a una red validada" width="420">
+<img src="assets/demos/nodo.gif" alt="Nodo generando un laboratorio CCNA en su interfaz web" width="640">
 
 **[Laboratorio de red empresarial](https://github.com/AJulianSec/enterprise-network-lab-cisco)**: Cisco IOS, Packet Tracer
 Red de un centro educativo con dos ISP, dos routers de borde, tres switches de núcleo de capa 3 con OSPF y EtherChannel LACP, y 11 switches de acceso repartidos en 18 VLAN. La gestión va por SSH v2, con login RADIUS en los switches de acceso; los puertos de acceso usan DHCP snooping y port-security. El repositorio incluye las configuraciones de los 16 equipos, una revisión de hardening que enumera lo que falta (como una redundancia HSRP que funcione) y una comprobación en CI que bloquea contraseñas sin tapar.
 
+<img src="assets/demos/enterprise-network.png" alt="Topología en Packet Tracer del laboratorio de red empresarial" width="640">
+
 **[SentinelScan](https://github.com/AJulianSec/SentinelScan)**: Python, asyncio
 Escáner de puertos TCP/UDP para entornos autorizados. Captura los banners de los servicios (y decodifica los binarios, como el saludo de MySQL), puede sondear HTTP, TLS, RDP y SMB para identificar servicios silenciosos, los compara con una base de datos local de vulnerabilidades y genera informes TXT, JSON, CSV y HTML. En una prueba comparativa encuentra los mismos puertos abiertos que Nmap, escribe un evento por línea para Wazuh o Elastic, y el README explica cómo se detecta un escaneo desde la defensa. Los tests se ejecutan en GitHub Actions.
 
-<img src="assets/sketches/sentinelscan.svg" alt="SentinelScan: escaneo de puertos en un laboratorio autorizado" width="420">
+<img src="assets/demos/sentinelscan.gif" alt="SentinelScan escaneando servicios de prueba y abriendo su informe HTML" width="640">
+
+<sub>Escaneo real de mi propio equipo, con servicios de prueba levantados para la grabación.</sub>
 
 **[CyberShield Encryptor](https://github.com/AJulianSec/CyberShield-BlueTeam-Tool)**: Python, cryptography
 Analizador que puntúa las contraseñas según cómo las rompe un atacante (zxcvbn más diccionarios en español, ataque realista frente a fuerza bruta pura) y cifrado AES-GCM de texto y archivos (PBKDF2, 600 000 iteraciones). También consulta Have I Been Pwned sin enviar la contraseña (k-anonimato). Interfaz gráfica y línea de comandos en español e inglés, con tests y ejecutables de Windows con sumas SHA-256 generados en GitHub Actions.
 
-<img src="assets/sketches/cybershield.svg" alt="CyberShield: cifrado de texto con AES-256-GCM" width="420">
+<img src="assets/demos/cybershield.gif" alt="CyberShield evaluando dos contraseñas y cifrando un texto con AES-256" width="640">
 
 **[SysLab](https://syslab.adriajulian.com/)**: Linux, Bash
 Laboratorio para aprender administración de Linux, redes, servicios, permisos y logs.
 
-<img src="assets/sketches/syslab.svg" alt="SysLab: un servidor Linux y las comprobaciones de una guía" width="420">
+<img src="assets/demos/syslab.gif" alt="Web de SysLab: portada, calculadora de subredes y sección de problemas" width="640">
 
 > **En curso:** un proyecto académico de infraestructura con servicios de red, identidad, web, base de datos y seguridad. Se publicará cuando esté terminado.
 
