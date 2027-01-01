@@ -32,11 +32,6 @@ A password analyser that rates passwords the way attackers crack them (zxcvbn pl
 
 <img src="assets/demos/cybershield.gif" alt="CyberShield rating two passwords and encrypting a text with AES-256" width="640">
 
-**[SysLab](https://syslab.adriajulian.com/)**: Linux, Bash
-A learning lab for Linux administration, networking, services, permissions and logs.
-
-<img src="assets/demos/syslab.gif" alt="SysLab website: home page, subnet calculator and troubleshooting section" width="640">
-
 > **In progress:** an academic infrastructure project covering networking, identity, web, database and security services. It will be published when it is finished.
 
 ## Experience

@@ -32,11 +32,6 @@ Analizador que puntúa las contraseñas según cómo las rompe un atacante (zxcv
 
 <img src="assets/demos/cybershield.gif" alt="CyberShield evaluando dos contraseñas y cifrando un texto con AES-256" width="640">
 
-**[SysLab](https://syslab.adriajulian.com/)**: Linux, Bash
-Laboratorio para aprender administración de Linux, redes, servicios, permisos y logs.
-
-<img src="assets/demos/syslab.gif" alt="Web de SysLab: portada, calculadora de subredes y sección de problemas" width="640">
-
 > **En curso:** un proyecto académico de infraestructura con servicios de red, identidad, web, base de datos y seguridad. Se publicará cuando esté terminado.
 
 ## Experiencia
